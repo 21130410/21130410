@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <h1 align="center">Hi 👋, I'm KIET TAN DANG</h1>
-<h3 align="center">I am a web developer with a strong foundation in Java for backend development and React for building dynamic, responsive user interfaces. I am proficient in core web technologies including HTML, CSS, and JavaScript, allowing me to create modern, user-friendly, and high-performance web applications. I am passionate about clean code, continuous learning, and delivering solutions that balance functionality, usability, and scalability.</h3>
+<h3 align="left">I am a web developer with a strong foundation in Java for backend development and React for building dynamic, responsive user interfaces. I am proficient in core web technologies including HTML, CSS, and JavaScript, allowing me to create modern, user-friendly, and high-performance web applications. I am passionate about clean code, continuous learning, and delivering solutions that balance functionality, usability, and scalability.</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
